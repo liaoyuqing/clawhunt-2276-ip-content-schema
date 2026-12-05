@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.0",
+  "locale": "zh-CN",
+  "duration_seconds": 45,
+  "hook": "一间共享办公，凭什么敢说自己不是二房东？",
+  "shots": [
+    {
+      "index": 1,
+      "t_start_ms": 0,
+      "t_end_ms": 4000,
+      "visual": "嘉宾正面中景，暖光，背景是会员墙",
+      "narration": "一间共享办公，凭什么敢说自己不是二房东？",
+      "on_screen_text": "不是二房东"
+    },
+    {
+      "index": 2,
+      "t_start_ms": 4000,
+      "t_end_ms": 24000,
+      "visual": "B-roll：活动签到台、交换名片的手部特写",
+      "narration": "因为会员买的不是工位，是能对上的人。"
+    },
+    {
+      "index": 3,
+      "t_start_ms": 24000,
+      "t_end_ms": 45000,
+      "visual": "回到嘉宾，字幕条压底",
+      "narration": "先做画像，再做活动，最后把商机记下来。",
+      "on_screen_text": "画像 → 活动 → 商机"
+    }
+  ],
+  "cta": "评论区说说你所在的空间怎么接资源",
+  "music_cue": "calm"
+}

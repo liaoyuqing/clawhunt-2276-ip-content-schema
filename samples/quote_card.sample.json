@@ -1,0 +1,21 @@
+{
+  "schema_version": "1.0",
+  "locale": "zh-CN",
+  "quote": "会员不是租客，是一张还没被连起来的网。",
+  "attribution": {
+    "speaker": "林一川（虚构）",
+    "role": "主理人",
+    "source_label": "第九期"
+  },
+  "layout": {
+    "aspect_ratio": "4:5",
+    "theme": "brand",
+    "background_hex": "#10243a",
+    "foreground_hex": "#f5f7fa",
+    "show_watermark": true
+  },
+  "source": {
+    "segment_id": "3f2b8c14-9d6e-4a71-8b25-0c7d9e1a4f60",
+    "at_ms": 418000
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://clawhunt.example/schemas/quote_card.schema.json",
+  "title": "quote_card",
+  "description": "One pull-quote rendered as a shareable card: quote text, attribution, palette and crop.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "quote",
+    "attribution",
+    "layout"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "const": "1.0",
+      "description": "Payload contract revision; bumped when a required field changes meaning."
+    },
+    "locale": {
+      "type": "string",
+      "pattern": "^[a-z]{2}(-[A-Z]{2})?$",
+      "description": "BCP 47 language tag of the text in this payload."
+    },
+    "quote": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 320
+    },
+    "attribution": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "speaker"
+      ],
+      "properties": {
+        "speaker": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80
+        },
+        "role": {
+          "type": "string",
+          "maxLength": 120
+        },
+        "source_label": {
+          "type": "string",
+          "maxLength": 120,
+          "description": "Episode or series name shown under the speaker."
+        }
+      }
+    },
+    "layout": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "aspect_ratio",
+        "theme"
+      ],
+      "properties": {
+        "aspect_ratio": {
+          "type": "string",
+          "enum": [
+            "1:1",
+            "4:5",
+            "9:16"
+          ]
+        },
+        "theme": {
+          "type": "string",
+          "enum": [
+            "light",
+            "dark",
+            "brand"
+          ]
+        },
+        "background_hex": {
+          "type": "string",
+          "pattern": "^#[0-9a-fA-F]{6}$"
+        },
+        "foreground_hex": {
+          "type": "string",
+          "pattern": "^#[0-9a-fA-F]{6}$"
+        },
+        "show_watermark": {
+          "type": "boolean"
+        }
+      }
+    },
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "segment_id": {
+          "type": "string",
+          "pattern": "^[0-9a-fA-F-]{36}$"
+        },
+        "at_ms": {
+          "type": "integer",
+          "minimum": 0
+        }
+      },
+      "description": "Where the quote was cut from, so a reviewer can re-listen."
+    }
+  }
+}

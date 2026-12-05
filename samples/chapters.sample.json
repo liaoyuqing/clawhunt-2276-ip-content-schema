@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.0",
+  "locale": "zh-CN",
+  "episode_title": "第九期：把一间共享办公做成产业连接器",
+  "chapters": [
+    {
+      "no": 1,
+      "title": "开场：为什么从场地走向资源",
+      "start_ms": 0,
+      "end_ms": 182000,
+      "summary": "主持人介绍本期嘉宾与讨论范围，说明从场地运营转向资源对接的动因。",
+      "key_points": [
+        "嘉宾为虚构人物",
+        "本期只讨论方法论"
+      ],
+      "speaker_ids": [
+        "spk_a",
+        "spk_b"
+      ]
+    },
+    {
+      "no": 2,
+      "title": "会员企业的三类真实需求",
+      "start_ms": 182000,
+      "end_ms": 745000,
+      "summary": "嘉宾把会员需求拆成找钱、找人和找订单三类，并各给一个虚构案例。",
+      "key_points": [
+        "需求分层",
+        "案例均为虚构"
+      ],
+      "speaker_ids": [
+        "spk_b"
+      ]
+    },
+    {
+      "no": 3,
+      "title": "收尾与下期预告",
+      "start_ms": 745000,
+      "end_ms": 905000,
+      "summary": "总结三条可执行建议，预告下期讨论招商团队的工作台。",
+      "speaker_ids": [
+        "spk_a"
+      ]
+    }
+  ]
+}

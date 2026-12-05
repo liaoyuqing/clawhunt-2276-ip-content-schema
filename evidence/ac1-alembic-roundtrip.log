@@ -1,0 +1,40 @@
+$ python -m alembic upgrade head
+# AC-1 step 1: upgrade from an empty schema to head
+INFO  [alembic.runtime.migration] Context impl PostgresqlImpl.
+INFO  [alembic.runtime.migration] Will assume transactional DDL.
+INFO  [alembic.runtime.migration] Running upgrade  -> 0001_ip_content, ip_outputs, ip_output_versions and ip_sensitive_flags
+
+EXIT=0  ELAPSED=3.3s
+------------------------------------------------------------------------------
+$ python -m alembic check
+# AC-1 step 2: alembic check - must report no new upgrade operations
+No new upgrade operations detected.
+INFO  [alembic.runtime.migration] Context impl PostgresqlImpl.
+INFO  [alembic.runtime.migration] Will assume transactional DDL.
+
+EXIT=0  ELAPSED=4.9s
+------------------------------------------------------------------------------
+$ python -m alembic downgrade base
+# AC-1 step 3: downgrade back to base
+INFO  [alembic.runtime.migration] Context impl PostgresqlImpl.
+INFO  [alembic.runtime.migration] Will assume transactional DDL.
+INFO  [alembic.runtime.migration] Running downgrade 0001_ip_content -> , ip_outputs, ip_output_versions and ip_sensitive_flags
+
+EXIT=0  ELAPSED=2.1s
+------------------------------------------------------------------------------
+$ python -m alembic upgrade head
+# AC-1 step 4: upgrade again after the downgrade
+INFO  [alembic.runtime.migration] Context impl PostgresqlImpl.
+INFO  [alembic.runtime.migration] Will assume transactional DDL.
+INFO  [alembic.runtime.migration] Running upgrade  -> 0001_ip_content, ip_outputs, ip_output_versions and ip_sensitive_flags
+
+EXIT=0  ELAPSED=2.1s
+------------------------------------------------------------------------------
+$ python -m alembic current
+# AC-1 step 5: current revision after the round trip
+0001_ip_content (head)
+INFO  [alembic.runtime.migration] Context impl PostgresqlImpl.
+INFO  [alembic.runtime.migration] Will assume transactional DDL.
+
+EXIT=0  ELAPSED=1.4s
+------------------------------------------------------------------------------
